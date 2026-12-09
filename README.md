@@ -1,7 +1,6 @@
 # Mestre da Matemática
 
 Site de preparação de professores de Matemática, criado pelo Professor Esmael.
-Instagram: [@esmaelssz](https://instagram.com/esmaelssz) · GitHub: [Projetos-Professor-Esmael](https://github.com/Projetos-Professor-Esmael)
 
 ## Publicar no GitHub Pages
 1. Crie um repositório em `Projetos-Professor-Esmael` (por exemplo `mestre-da-matematica`) e envie todo o conteúdo desta pasta.
